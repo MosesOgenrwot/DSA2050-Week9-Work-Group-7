@@ -19,7 +19,7 @@ Complete the lab **in your existing groups**. Work together on one notebook and 
 
 | Group member | Student ID | Work completed | GitHub username or commit reference |
 | --- | --- | --- | --- |
-| Sylvia Kaguuku | 672060 | [Data inspection and leakage-safe features] | [Username] |
+| Sylvia Kaguuku | 672060 | [Data inspection and leakage-safe features] | sylviakaguuku |
 | Susan Wanjiru | 673011 | [Pipelines, CV and modelling / grid search] | susannduta |
 | Rachel Momita | 665601 | [Evaluation: errors, subgroups, permutation importance] | Rmomita |
 | Moses Ogenrwot | 673380 | [Documentation: README, rationale, final checks] | MosesOgenrwot |
